@@ -16,6 +16,8 @@ input,select{font:inherit}
 .gdark{color:#6B2F8F}
 .ph{background:#FFFFFF;border-radius:24px;overflow:hidden;display:flex;flex-direction:column}
 .ph img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;display:block;background:#F5F5F7}
+.phgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+@media(max-width:900px){.phgrid{grid-template-columns:repeat(2,1fr)}}
 .ph div{padding:14px 18px;font-size:16px;font-weight:700}
 </style>
 
@@ -111,7 +113,7 @@ input,select{font:inherit}
 <div style="background: #FFFFFF; border-radius: 20px; padding: 18px 20px; font-size: 16px; font-weight: 600">✓ Débarras en option</div>
 </div>
 <div style="flex: 1 1 100%; min-width: 0; display: flex; flex-direction: column; gap: 10px">
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px">
+<div class="phgrid">
 <div class="ph"><img src="https://images.pexels.com/photos/5903826/pexels-photo-5903826.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Plan de travail de cuisine nettoyé avec un chiffon" loading="lazy" width="700" height="525"><div>Cuisine, four et hotte</div></div>
 <div class="ph"><img src="https://images.pexels.com/photos/9462650/pexels-photo-9462650.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Baignoire et carrelage nettoyés avec une éponge" loading="lazy" width="700" height="525"><div>Salle de bain et joints</div></div>
 <div class="ph"><img src="https://images.pexels.com/photos/4440536/pexels-photo-4440536.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Vitre nettoyée avec un spray et des gants roses" loading="lazy" width="700" height="525"><div>Vitres et stores</div></div>

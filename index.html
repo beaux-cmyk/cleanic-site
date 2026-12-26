@@ -68,6 +68,8 @@ input,select{font:inherit}
 <input type="text" name="commune" placeholder="Ex. Carouge" required style="padding: 12px 14px; border: 1px solid #DDDDDD; border-radius: 14px"></label>
 </div>
 <label style="display: flex; align-items: center; gap: 10px; font-size: 15px"><input type="checkbox" name="debarras" value="oui" style="width: 20px; height: 20px"> J'ai aussi besoin d'un débarras</label>
+<label style="display: flex; align-items: center; gap: 10px; font-size: 15px"><input type="checkbox" id="demenagement" name="demenagement" value="oui" style="width: 20px; height: 20px"> J'ai aussi besoin d'un déménagement</label>
+<label id="consdem" style="display: none; align-items: flex-start; gap: 10px; font-size: 13px; line-height: 1.45; color: #777777"><input type="checkbox" id="consentement_demenagement" name="consentement_demenagement" value="oui" style="width: 20px; height: 20px; flex-shrink: 0; margin: 0"> <span>J'accepte aussi que ma demande soit transmise à une entreprise de déménagement partenaire.</span></label>
 <div style="display: flex; flex-wrap: wrap; gap: 12px">
 <label style="flex: 1 1 140px; display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Nom
 <input type="text" name="nom" autocomplete="name" required style="padding: 12px 14px; border: 1px solid #DDDDDD; border-radius: 14px"></label>
@@ -148,5 +150,6 @@ input,select{font:inherit}
 </footer>
 
 </div>
+<script>(function(){var d=document.getElementById('demenagement'),l=document.getElementById('consdem'),c=document.getElementById('consentement_demenagement');if(!d)return;function u(){l.style.display=d.checked?'flex':'none';c.required=d.checked;if(!d.checked)c.checked=false;}d.addEventListener('change',u);u();})();</script>
 </body>
 </html>

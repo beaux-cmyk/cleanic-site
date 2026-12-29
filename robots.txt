@@ -1,3 +1,4 @@
 User-agent: *
 Disallow: /merci.html
+Disallow: /merci-partenaire.html
 Sitemap: https://cleanic-geneve.ch/sitemap.xml
